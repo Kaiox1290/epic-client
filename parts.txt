@@ -1,0 +1,3 @@
+part1.zip|508358798|b8f69d7bdccdc1d4611fb6b9569677b683ff1d15eac8c4acde5062324725fb78|https://github.com/Kaiox1290/epic-client/releases/download/client-1087/part1.zip
+part2.zip|357006002|ab03408cb722c0b2a5851b825157bc1c1a9040ef970337eb8741b608f6f32d39|https://github.com/Kaiox1290/epic-client/releases/download/client-1087/part2.zip
+part3.zip|546109099|a14f66ebd3282e6062d4bce1cdcc8d7bd7e736dddaa859cc4ae4774bf78af349|https://github.com/Kaiox1290/epic-client/releases/download/client-1087/part3.zip
