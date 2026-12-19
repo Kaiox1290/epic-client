@@ -1,0 +1,5 @@
+selfupdate_cf2.exe
+patcher_cf.exe
+patcher_cf2.exe
+GameGuard.des
+HGWC.exe.bak
